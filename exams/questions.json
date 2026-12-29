@@ -1,0 +1,1743 @@
+{
+  "version": 2,
+  "papers": [
+    {
+      "id": "vize-1-havuz",
+      "title": "Vize soru havuzu · 1. vize klasörü",
+      "exam": "practice",
+      "file": "exams/archive/vize-1-havuz.pdf"
+    },
+    {
+      "id": "vize-2-havuz",
+      "title": "Vize soru havuzu · 2. vize klasörü (aynı PDF)",
+      "exam": "practice",
+      "file": "exams/archive/vize-2-havuz.pdf"
+    },
+    {
+      "id": "2023-vize-1",
+      "title": "2023 Vize 1 · hatırlanan konular",
+      "exam": "vize",
+      "file": "exams/archive/2023-vize-1.pdf"
+    },
+    {
+      "id": "2022-quiz-2-a",
+      "title": "2022 Quiz 2 · ilk ekran",
+      "exam": "quiz",
+      "file": "exams/archive/2022-quiz-2-a.jpg"
+    },
+    {
+      "id": "2022-quiz-2-b",
+      "title": "2022 Quiz 2 · ikinci ekran",
+      "exam": "quiz",
+      "file": "exams/archive/2022-quiz-2-b.jpg"
+    },
+    {
+      "id": "2023-vize-2",
+      "title": "2023 Vize 2 · öğrenci aktarımı",
+      "exam": "vize",
+      "file": "exams/archive/2023-vize-2.pdf"
+    },
+    {
+      "id": "final-ekran",
+      "title": "Final · süreli sınav ekranı (tarihsiz)",
+      "exam": "final",
+      "file": "exams/archive/final-ekran.jpeg"
+    },
+    {
+      "id": "final-sorular",
+      "title": "Final · yanıt ekranı (tarihsiz)",
+      "exam": "final",
+      "file": "exams/archive/final-sorular.png"
+    },
+    {
+      "id": "2024-final",
+      "title": "8 Ocak 2024 Final · öğrenci aktarımı",
+      "exam": "final",
+      "file": "exams/archive/2024-final.pdf"
+    }
+  ],
+  "sources": {
+    "final-ekran": "exams/archive/final-ekran.jpeg · 5. soru"
+  },
+  "groups": [
+    {
+      "id": "alistirma",
+      "title": "Alıştırmalar"
+    },
+    {
+      "id": "ekran",
+      "title": "Sınav ekranları"
+    },
+    {
+      "id": "aktarim",
+      "title": "Öğrenci aktarımları"
+    },
+    {
+      "id": "havuz",
+      "title": "Tarihsiz vize soru havuzu"
+    }
+  ],
+  "topics": [
+    {
+      "id": "antik-bilim",
+      "title": "Gölgeden Dünya’nın çevresine",
+      "lesson": "antik-bilim"
+    },
+    {
+      "id": "gok-modelleri",
+      "title": "Hareketli bir Dünya’dan gökyüzüne bakmak",
+      "lesson": "gok-modelleri"
+    },
+    {
+      "id": "deney-ve-isik",
+      "title": "Deney, ışık ve bilginin paylaşımı",
+      "lesson": "deney-ve-isik"
+    },
+    {
+      "id": "newton",
+      "title": "Newton ve yörüngede serbest düşüş",
+      "lesson": "newton"
+    },
+    {
+      "id": "gazlar-ve-baglar",
+      "title": "Gaz basıncından kimyasal bağa",
+      "lesson": "gazlar-ve-baglar"
+    },
+    {
+      "id": "organik-kimya",
+      "title": "Aynı formül, farklı moleküller",
+      "lesson": "organik-kimya"
+    },
+    {
+      "id": "kalitim",
+      "title": "Hücre, doğal seçilim ve kalıtım",
+      "lesson": "kalitim"
+    },
+    {
+      "id": "hesaplama",
+      "title": "Bitlerden Turing makinesine",
+      "lesson": "hesaplama"
+    }
+  ],
+  "questions": [
+    {
+      "id": "vize-1-havuz-q1",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 1",
+      "number": "1",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 1",
+      "stem": "What is Science ?"
+    },
+    {
+      "id": "vize-1-havuz-q2",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 2",
+      "number": "2",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 2",
+      "stem": "Can you give a name a few contributions of Aristotle that is significant."
+    },
+    {
+      "id": "vize-1-havuz-q3",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 3",
+      "number": "3",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 3",
+      "stem": "What are the 4 causes of Aristotle. Give example to each."
+    },
+    {
+      "id": "vize-1-havuz-q4",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 4",
+      "number": "4",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 4",
+      "stem": "Deduction would follow from premises. Give an example."
+    },
+    {
+      "id": "vize-1-havuz-q5",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 5",
+      "number": "5",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 5",
+      "stem": "Did you see John ? What are the presuppositions in this statement ?"
+    },
+    {
+      "id": "vize-1-havuz-q6",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 6",
+      "number": "6",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 6",
+      "stem": "Talk about the need/history of counting ? What are the advantages of current counting system ?"
+    },
+    {
+      "id": "vize-1-havuz-q7",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 7",
+      "number": "7",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 7",
+      "stem": "Why do you think invention of Zero was difficult and significant."
+    },
+    {
+      "id": "vize-1-havuz-q8",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 8",
+      "number": "8",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 8",
+      "stem": "What are the three types of Calendar ?"
+    },
+    {
+      "id": "vize-1-havuz-q9",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 9",
+      "number": "9",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 9",
+      "stem": "Can you briefly explain Julian Calendar ?"
+    },
+    {
+      "id": "vize-1-havuz-q10",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 10",
+      "number": "10",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 10",
+      "stem": "Please explain Gregorian Calendar ? How it is more accurate than the Julian ?"
+    },
+    {
+      "id": "vize-1-havuz-q11",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 11",
+      "number": "11",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 11",
+      "stem": "What is the state of science before the Greeks ?"
+    },
+    {
+      "id": "vize-1-havuz-q12",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 12",
+      "number": "12",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 12",
+      "stem": "How Greek’s approach to science is different ?"
+    },
+    {
+      "id": "vize-1-havuz-q13",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 13",
+      "number": "13",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 13",
+      "stem": "According to Zeno all movements are illusion, He proposed 2 paradox, give 1 of them ?"
+    },
+    {
+      "id": "vize-1-havuz-q14",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 14",
+      "number": "14",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 14",
+      "stem": "What is Pythagorean theorem and how would you prove it ?"
+    },
+    {
+      "id": "vize-1-havuz-q15",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 15",
+      "number": "15",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 15",
+      "stem": "Prove $2^{1/2}$ is irrational."
+    },
+    {
+      "id": "vize-1-havuz-q16",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 16",
+      "number": "16",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 16",
+      "stem": "Stars/Planets must be spherical and move in circles around the Earth. However, there was early evidence that is contradictory, Briefly explain"
+    },
+    {
+      "id": "vize-1-havuz-q17",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 17",
+      "number": "17",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 17",
+      "stem": "How Eratosthenes determined the radius of the Earth ?"
+    },
+    {
+      "id": "vize-1-havuz-q18",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 18",
+      "number": "18",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 18",
+      "stem": "How Aristarchus calculated the diameter of the Moon and then the distance between the Moon and Earth"
+    },
+    {
+      "id": "vize-1-havuz-q19",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 19",
+      "number": "19",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 19",
+      "stem": "How did Archimedes proved the Law of Lever using center of Mass"
+    },
+    {
+      "id": "vize-1-havuz-q20",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 20",
+      "number": "20",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 20",
+      "stem": "How did Archimedes calculate the volume of sphere ?"
+    },
+    {
+      "id": "vize-1-havuz-q21",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 21",
+      "number": "21",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 21",
+      "stem": "How did Archimedes estimated the PI constant ?"
+    },
+    {
+      "id": "vize-1-havuz-q22",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 22",
+      "number": "22",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 22",
+      "stem": "How could you determine if the Grown of King is made from Gold as opposed to Silver ? (Consider displacement of Water)"
+    },
+    {
+      "id": "vize-1-havuz-q23",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 23",
+      "number": "23",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 23",
+      "stem": "Why Ptolemy's Geocentric model was useful for Sailors ?"
+    },
+    {
+      "id": "vize-1-havuz-q24",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 24",
+      "number": "24",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 24",
+      "stem": "Why Lucretius poem was significant ?"
+    },
+    {
+      "id": "vize-1-havuz-q25",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 25",
+      "number": "25",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=1",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 25",
+      "stem": "Can you talk about the Roman Legal System including new concepts that they introduced."
+    },
+    {
+      "id": "vize-1-havuz-q26",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 26",
+      "number": "26",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 26",
+      "stem": "Explain the following according to Roman Legal System. “The judgment and punishments are based on precedent, on rulings that previous judges and juries have made."
+    },
+    {
+      "id": "vize-1-havuz-q27",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 27",
+      "number": "27",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 27",
+      "stem": "What is Conflict of Interest and give an example ?"
+    },
+    {
+      "id": "vize-1-havuz-q28",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 28",
+      "number": "28",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 28",
+      "stem": "What are checks and balances in governing ?"
+    },
+    {
+      "id": "vize-1-havuz-q29",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 29",
+      "number": "29",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 29",
+      "stem": "How did Romans create division of power ?"
+    },
+    {
+      "id": "vize-1-havuz-q30",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 30",
+      "number": "30",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 30",
+      "stem": "Name at least 4 innovations of Romans and explain them ?"
+    },
+    {
+      "id": "vize-1-havuz-q31",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 31",
+      "number": "31",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 31",
+      "stem": "Name 2 important contribution of Ottomans to science and technology ?"
+    },
+    {
+      "id": "vize-1-havuz-q32",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 32",
+      "number": "32",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 32",
+      "stem": "Name as many Islamic Scientist as you can."
+    },
+    {
+      "id": "vize-1-havuz-q33",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 33",
+      "number": "33",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 33",
+      "stem": "There were problems with GeoCentric Model as Math did not agree with Observations. Can you explain how ?"
+    },
+    {
+      "id": "vize-1-havuz-q34",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 34",
+      "number": "34",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 34",
+      "stem": "There was the class of ____ centric and ____ centric model. Fill in the blanks"
+    },
+    {
+      "id": "vize-1-havuz-q35",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 35",
+      "number": "35",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 35",
+      "stem": "The result of _______________ insistence of scientific measurement as a source of truth may well have been the starting point of the coming Scientific Revolution. What did Copernicus claim about the earth and its movement ?"
+    },
+    {
+      "id": "vize-1-havuz-q36",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 36",
+      "number": "36",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 36",
+      "stem": "Please explain relativity using a moving ship and observer one in the shore the other one on the ship."
+    },
+    {
+      "id": "vize-1-havuz-q37",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 37",
+      "number": "37",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 37",
+      "stem": "Why the invention of the telescope and the microscope and accurate devices for measuring temperature, pressure, and time is important ?"
+    },
+    {
+      "id": "vize-1-havuz-q38",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 38",
+      "number": "38",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 38",
+      "stem": "Why Tyco Brahe’s work is important ?"
+    },
+    {
+      "id": "vize-1-havuz-q39",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 39",
+      "number": "39",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 39",
+      "stem": "What is Kepler’s contribution to the Science ?"
+    },
+    {
+      "id": "vize-1-havuz-q40",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 40",
+      "number": "40",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 40",
+      "stem": "What are the 3 laws of Motion for Kepler and explain them ?"
+    },
+    {
+      "id": "vize-1-havuz-q41",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 41",
+      "number": "41",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 41",
+      "stem": "Galileo Galile observed the motions of pendulums and the time of swing was independent of _________________ from which the pendulum started the swing."
+    },
+    {
+      "id": "vize-1-havuz-q42",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 42",
+      "number": "42",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 42",
+      "stem": "What was Galileo’s work with inclined planes ?"
+    },
+    {
+      "id": "vize-1-havuz-q43",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 43",
+      "number": "43",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 43",
+      "stem": "Galileo determined that speed is independent of _____________ for dropped ball ?"
+    },
+    {
+      "id": "vize-1-havuz-q44",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 44",
+      "number": "44",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 44",
+      "stem": "The speed of the rolling balls was proportional to the _____________ they fell"
+    },
+    {
+      "id": "vize-1-havuz-q45",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 45",
+      "number": "45",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=2",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 45",
+      "stem": "Galileo built his own _____________________ which he made amazing series of discoveries for universe"
+    },
+    {
+      "id": "vize-1-havuz-q46",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 46",
+      "number": "46",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 46",
+      "stem": "Galileo wrote “The Dialogue Concerning the Two Chief World Systems”. Which Systems he is referring to ?"
+    },
+    {
+      "id": "vize-1-havuz-q47",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "newton"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 47",
+      "number": "47",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 47",
+      "stem": "Please explain Newtons Differential Calculus with a car example."
+    },
+    {
+      "id": "vize-1-havuz-q48",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "newton"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 48",
+      "number": "48",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 48",
+      "stem": "How did Newton resolved Zenos Paradox"
+    },
+    {
+      "id": "vize-1-havuz-q49",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "newton"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 49",
+      "number": "49",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 49",
+      "stem": "Can you explain Newton’s 3 laws"
+    },
+    {
+      "id": "vize-1-havuz-q50",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "newton"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 50",
+      "number": "50",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 50",
+      "stem": "What is Law of Universal Gravitation, assuming a circular motion, please explain satellite’s orbit ?"
+    },
+    {
+      "id": "vize-1-havuz-q51",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "newton"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 51",
+      "number": "51",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 51",
+      "stem": "What is supermoon and why does it happen ? When was the last time it occurred ?"
+    },
+    {
+      "id": "vize-1-havuz-q52",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "newton"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 52",
+      "number": "52",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 52",
+      "stem": "How can you calculate Mass of Earth using Universal Gravitation and Gravity Force ?"
+    },
+    {
+      "id": "vize-1-havuz-q53",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 53",
+      "number": "53",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 53",
+      "stem": "What kind of Telescope Newton invented that improved space observation ?"
+    },
+    {
+      "id": "vize-1-havuz-q54",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 54",
+      "number": "54",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 54",
+      "stem": "Light Prism experiment of Newton show that a white ray passing through a prism at a 45 degrees angle splits light into colors of rainbow. How ?"
+    },
+    {
+      "id": "vize-1-havuz-q55",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "newton"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 55",
+      "number": "55",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 55",
+      "stem": "How did we measure the distance between the moon and the Earth more accurately ?"
+    },
+    {
+      "id": "vize-1-havuz-q56",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "newton"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 56",
+      "number": "56",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 56",
+      "stem": "Why do you think the “The Principia Mathematica” is an important book ?"
+    },
+    {
+      "id": "vize-1-havuz-q57",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 57",
+      "number": "57",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 57",
+      "stem": "Why do you think Scientific Nomenclature is important. And how is it related to science."
+    },
+    {
+      "id": "vize-1-havuz-q58",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 58",
+      "number": "58",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 58",
+      "stem": "How did the dissemination of information become easy ?"
+    },
+    {
+      "id": "vize-1-havuz-q59",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 59",
+      "number": "59",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 59",
+      "stem": "What is the difference between Science and Technology ?"
+    },
+    {
+      "id": "vize-1-havuz-q60",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 60",
+      "number": "60",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 60",
+      "stem": "Please provide a diagram of an optical telescope and show it main components."
+    },
+    {
+      "id": "vize-1-havuz-q61",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 61",
+      "number": "61",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 61",
+      "stem": "How does a lens work ? Explain with drawing."
+    },
+    {
+      "id": "vize-1-havuz-q62",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 62",
+      "number": "62",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 62",
+      "stem": "How does an image reverse sides when it is observed in front of object lens ?"
+    },
+    {
+      "id": "vize-1-havuz-q63",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 63",
+      "number": "63",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 63",
+      "stem": "What is the difference between Reflecting vs Refracting telescope"
+    },
+    {
+      "id": "vize-1-havuz-q64",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "gazlar-ve-baglar"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 64",
+      "number": "64",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 64",
+      "stem": "What is the work of Torrecelli and why is it significant ?"
+    },
+    {
+      "id": "vize-1-havuz-q65",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "gazlar-ve-baglar"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 65",
+      "number": "65",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 65",
+      "stem": "Briefly explain the phenomena that relates to low and high air pressure and its consequences"
+    },
+    {
+      "id": "vize-1-havuz-q66",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 66",
+      "number": "66",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 66",
+      "stem": "Why was the invention of pendulum clock was important"
+    },
+    {
+      "id": "vize-1-havuz-q67",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 67",
+      "number": "67",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 67",
+      "stem": "What was the work of Descartes ?"
+    },
+    {
+      "id": "vize-1-havuz-q68",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 68",
+      "number": "68",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=3",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 68",
+      "stem": "Briefly explain analytical geometry ?"
+    },
+    {
+      "id": "vize-1-havuz-q69",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "newton"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 69",
+      "number": "69",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=4",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 69",
+      "stem": "How do you bring a satellite close to Earth ?"
+    },
+    {
+      "id": "vize-1-havuz-q70",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 70",
+      "number": "70",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=4",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 70",
+      "stem": "What is the difference between inductive reasoning vs deductive reasoning ?"
+    },
+    {
+      "id": "vize-1-havuz-q71",
+      "type": "open",
+      "group": "havuz",
+      "exam": "practice",
+      "topics": [
+        "newton"
+      ],
+      "label": "Vize soru havuzu · 1. vize klasörü · 71",
+      "number": "71",
+      "paper": "exams/archive/vize-1-havuz.pdf#page=4",
+      "ref": "Vize soru havuzu · 1. vize klasörü · 71",
+      "stem": "How do you know the existence of Black Holes ?"
+    },
+    {
+      "id": "2023-vize-2-q1",
+      "type": "open",
+      "group": "aktarim",
+      "exam": "vize",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "2023 Vize 2 · öğrenci aktarımı · 1",
+      "number": "1",
+      "paper": "exams/archive/2023-vize-2.pdf#page=1",
+      "ref": "2023 Vize 2 · öğrenci aktarımı · 1",
+      "stem": "Jupitere bakarak ışığın hızını nasıl buldu roomer"
+    },
+    {
+      "id": "2023-vize-2-q2",
+      "type": "open",
+      "group": "aktarim",
+      "exam": "vize",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "label": "2023 Vize 2 · öğrenci aktarımı · 2",
+      "number": "2",
+      "paper": "exams/archive/2023-vize-2.pdf#page=1",
+      "ref": "2023 Vize 2 · öğrenci aktarımı · 2",
+      "stem": "Teleskopla jupitere bakarak neyi fark etti galile"
+    },
+    {
+      "id": "2023-vize-2-q3",
+      "type": "open",
+      "group": "aktarim",
+      "exam": "vize",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "2023 Vize 2 · öğrenci aktarımı · 3",
+      "number": "3",
+      "paper": "exams/archive/2023-vize-2.pdf#page=1",
+      "ref": "2023 Vize 2 · öğrenci aktarımı · 3",
+      "stem": "How did Newton prove that white light is composed of muliple colors?"
+    },
+    {
+      "id": "2024-final-q1",
+      "type": "open",
+      "group": "aktarim",
+      "exam": "final",
+      "topics": [
+        "organik-kimya"
+      ],
+      "label": "8 Ocak 2024 Final · öğrenci aktarımı · 1",
+      "number": "1",
+      "paper": "exams/archive/2024-final.pdf#page=1",
+      "ref": "8 Ocak 2024 Final · öğrenci aktarımı · 1",
+      "stem": "Same chemical composition but different physical features of compounds are due to differences in what?",
+      "note": "Aynı soru tarihsiz süreli final ekranında da 5. sırada yer alıyor.",
+      "sources": [
+        "final-ekran"
+      ]
+    },
+    {
+      "id": "2024-final-q2",
+      "type": "open",
+      "group": "aktarim",
+      "exam": "final",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "8 Ocak 2024 Final · öğrenci aktarımı · 2",
+      "number": "2",
+      "paper": "exams/archive/2024-final.pdf#page=1",
+      "ref": "8 Ocak 2024 Final · öğrenci aktarımı · 2",
+      "stem": "What is the importance of scientific nomenclature?"
+    },
+    {
+      "id": "2024-final-q3",
+      "type": "open",
+      "group": "aktarim",
+      "exam": "final",
+      "topics": [
+        "gazlar-ve-baglar"
+      ],
+      "label": "8 Ocak 2024 Final · öğrenci aktarımı · 3",
+      "number": "3",
+      "paper": "exams/archive/2024-final.pdf#page=1",
+      "ref": "8 Ocak 2024 Final · öğrenci aktarımı · 3",
+      "stem": "What is radioactivity?"
+    },
+    {
+      "id": "2024-final-q5",
+      "type": "open",
+      "group": "aktarim",
+      "exam": "final",
+      "topics": [
+        "kalitim"
+      ],
+      "label": "8 Ocak 2024 Final · öğrenci aktarımı · 5",
+      "number": "5",
+      "paper": "exams/archive/2024-final.pdf#page=1",
+      "ref": "8 Ocak 2024 Final · öğrenci aktarımı · 5",
+      "stem": "How did scientists find out the structure of DNA?"
+    },
+    {
+      "id": "2024-final-q6",
+      "type": "open",
+      "group": "aktarim",
+      "exam": "final",
+      "topics": [
+        "gazlar-ve-baglar"
+      ],
+      "label": "8 Ocak 2024 Final · öğrenci aktarımı · 6",
+      "number": "6",
+      "paper": "exams/archive/2024-final.pdf#page=1",
+      "ref": "8 Ocak 2024 Final · öğrenci aktarımı · 6",
+      "stem": "What is the significance of Mendeleev's discovery of the periodic table for science?"
+    },
+    {
+      "id": "2024-final-q7",
+      "type": "open",
+      "group": "aktarim",
+      "exam": "final",
+      "topics": [
+        "organik-kimya"
+      ],
+      "label": "8 Ocak 2024 Final · öğrenci aktarımı · 7",
+      "number": "7",
+      "paper": "exams/archive/2024-final.pdf#page=1",
+      "ref": "8 Ocak 2024 Final · öğrenci aktarımı · 7",
+      "stem": "What is Stereochemistry? How do computer scientists work on this?"
+    },
+    {
+      "id": "2024-final-q8",
+      "type": "open",
+      "group": "aktarim",
+      "exam": "final",
+      "topics": [
+        "kalitim"
+      ],
+      "label": "8 Ocak 2024 Final · öğrenci aktarımı · 8",
+      "number": "8",
+      "paper": "exams/archive/2024-final.pdf#page=1",
+      "ref": "8 Ocak 2024 Final · öğrenci aktarımı · 8",
+      "stem": "Explain the relationship between biochemistry, molecular biology and genetics."
+    },
+    {
+      "id": "2022-quiz-2-a-q1",
+      "type": "open",
+      "group": "ekran",
+      "exam": "quiz",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "2022 Quiz 2 · ilk ekran · 1",
+      "number": "1",
+      "paper": "exams/archive/2022-quiz-2-a.jpg",
+      "ref": "2022 Quiz 2 · ilk ekran · 1",
+      "stem": "What is Descartes approach in conducting Science. Explain."
+    },
+    {
+      "id": "2022-quiz-2-a-q3",
+      "type": "open",
+      "group": "ekran",
+      "exam": "quiz",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "2022 Quiz 2 · ilk ekran · 3",
+      "number": "3",
+      "paper": "exams/archive/2022-quiz-2-a.jpg",
+      "ref": "2022 Quiz 2 · ilk ekran · 3",
+      "stem": "What experiment did Newton do to explain the day light to dispute Hooke ?"
+    },
+    {
+      "id": "2022-quiz-2-b-q4",
+      "type": "open",
+      "group": "ekran",
+      "exam": "quiz",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "label": "2022 Quiz 2 · ikinci ekran · 4",
+      "number": "4",
+      "paper": "exams/archive/2022-quiz-2-b.jpg",
+      "ref": "2022 Quiz 2 · ikinci ekran · 4",
+      "stem": "What are the contributions of Galileo to Science ?"
+    },
+    {
+      "id": "2022-quiz-2-b-q5",
+      "type": "open",
+      "group": "ekran",
+      "exam": "quiz",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "label": "2022 Quiz 2 · ikinci ekran · 5",
+      "number": "5",
+      "paper": "exams/archive/2022-quiz-2-b.jpg",
+      "ref": "2022 Quiz 2 · ikinci ekran · 5",
+      "stem": "Please explain the achievements in Astronomy in 1 sentence by Copernicus: Tycho Brahe: Kepler:"
+    },
+    {
+      "id": "final-ekran-q1",
+      "type": "open",
+      "group": "ekran",
+      "exam": "final",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Final · süreli sınav ekranı (tarihsiz) · 1",
+      "number": "1",
+      "paper": "exams/archive/final-ekran.jpeg",
+      "ref": "Final · süreli sınav ekranı (tarihsiz) · 1",
+      "stem": "What is spectroscope used for?"
+    },
+    {
+      "id": "final-ekran-q2",
+      "type": "open",
+      "group": "ekran",
+      "exam": "final",
+      "topics": [
+        "gazlar-ve-baglar"
+      ],
+      "label": "Final · süreli sınav ekranı (tarihsiz) · 2",
+      "number": "2",
+      "paper": "exams/archive/final-ekran.jpeg",
+      "ref": "Final · süreli sınav ekranı (tarihsiz) · 2",
+      "stem": "Why scientist choose to study gases for Chemistry"
+    },
+    {
+      "id": "final-ekran-q3",
+      "type": "open",
+      "group": "ekran",
+      "exam": "final",
+      "topics": [
+        "gazlar-ve-baglar"
+      ],
+      "label": "Final · süreli sınav ekranı (tarihsiz) · 3",
+      "number": "3",
+      "paper": "exams/archive/final-ekran.jpeg",
+      "ref": "Final · süreli sınav ekranı (tarihsiz) · 3",
+      "stem": "________ Forces play the key role in Chemical Affinity"
+    },
+    {
+      "id": "final-ekran-q4",
+      "type": "open",
+      "group": "ekran",
+      "exam": "final",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Final · süreli sınav ekranı (tarihsiz) · 4",
+      "number": "4",
+      "paper": "exams/archive/final-ekran.jpeg",
+      "ref": "Final · süreli sınav ekranı (tarihsiz) · 4",
+      "stem": "How do wealth increases according to Smith ?"
+    },
+    {
+      "id": "final-ekran-q6",
+      "type": "open",
+      "group": "ekran",
+      "exam": "final",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "label": "Final · süreli sınav ekranı (tarihsiz) · 6",
+      "number": "6",
+      "paper": "exams/archive/final-ekran.jpeg",
+      "ref": "Final · süreli sınav ekranı (tarihsiz) · 6",
+      "stem": "In order to improve a process what steps would you take."
+    },
+    {
+      "id": "final-sorular-q1",
+      "type": "open",
+      "group": "ekran",
+      "exam": "final",
+      "topics": [
+        "hesaplama"
+      ],
+      "label": "Final · yanıt ekranı (tarihsiz) · 1",
+      "number": "1",
+      "paper": "exams/archive/final-sorular.png",
+      "ref": "Final · yanıt ekranı (tarihsiz) · 1",
+      "stem": "Write the steps that led to the development of Transistors"
+    },
+    {
+      "id": "final-sorular-q2",
+      "type": "open",
+      "group": "ekran",
+      "exam": "final",
+      "topics": [
+        "organik-kimya"
+      ],
+      "label": "Final · yanıt ekranı (tarihsiz) · 2",
+      "number": "2",
+      "paper": "exams/archive/final-sorular.png",
+      "ref": "Final · yanıt ekranı (tarihsiz) · 2",
+      "stem": "Which invention started the industrial revolution. Why"
+    },
+    {
+      "id": "final-sorular-q3",
+      "type": "open",
+      "group": "ekran",
+      "exam": "final",
+      "topics": [
+        "organik-kimya"
+      ],
+      "label": "Final · yanıt ekranı (tarihsiz) · 3",
+      "number": "3",
+      "paper": "exams/archive/final-sorular.png",
+      "ref": "Final · yanıt ekranı (tarihsiz) · 3",
+      "stem": "Computer Scientist today work on Stereochemistry. How ?"
+    },
+    {
+      "id": "final-sorular-q4",
+      "type": "open",
+      "group": "ekran",
+      "exam": "final",
+      "topics": [
+        "hesaplama"
+      ],
+      "label": "Final · yanıt ekranı (tarihsiz) · 4",
+      "number": "4",
+      "paper": "exams/archive/final-sorular.png",
+      "ref": "Final · yanıt ekranı (tarihsiz) · 4",
+      "stem": "You would like to represent East-West-North-South and you have 2 electrical switches, how can you achieve that."
+    },
+    {
+      "id": "final-sorular-q5",
+      "type": "open",
+      "group": "ekran",
+      "exam": "final",
+      "topics": [
+        "hesaplama"
+      ],
+      "label": "Final · yanıt ekranı (tarihsiz) · 5",
+      "number": "5",
+      "paper": "exams/archive/final-sorular.png",
+      "ref": "Final · yanıt ekranı (tarihsiz) · 5",
+      "stem": "What is the relationship between entropy and information age ?"
+    },
+    {
+      "id": "alistirma-01",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "ref": "Alıştırma · CSE 181 slaytları",
+      "lang": "tr",
+      "stem": "İki kent arasındaki yay 600 km ve merkez açı 6° ise küresel Dünya’nın çevresi kaç km olur?",
+      "options": [
+        "3.600",
+        "36.000",
+        "216.000"
+      ],
+      "answer": 1,
+      "why": "6° tam turun 1/60’ıdır. Yay uzunluğu 60 ile çarpılır."
+    },
+    {
+      "id": "alistirma-02",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "antik-bilim"
+      ],
+      "ref": "Alıştırma · CSE 181 slaytları",
+      "lang": "tr",
+      "stem": "Bir heykeli yapan ustanın emeği Aristoteles’in hangi nedenine karşılık gelir?",
+      "options": [
+        "Etkin neden",
+        "Maddi neden",
+        "Ereksel neden"
+      ],
+      "answer": 0,
+      "why": "Usta biçimi maddeye kazandıran etkendir."
+    },
+    {
+      "id": "alistirma-03",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "ref": "Alıştırma · CSE 181 slaytları",
+      "lang": "tr",
+      "stem": "Kepler’e göre bir gezegen Güneş’e en yakınken eşit sürede nasıl bir yay alır?",
+      "options": [
+        "Daha kısa",
+        "Aynı uzunlukta",
+        "Daha uzun"
+      ],
+      "answer": 2,
+      "why": "Yarıçap kısalınca aynı alanı taramak için hız artar."
+    },
+    {
+      "id": "alistirma-04",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "gok-modelleri"
+      ],
+      "ref": "Alıştırma · CSE 181 slaytları",
+      "lang": "tr",
+      "stem": "Sabit hızlı gemide direkten bırakılan topun yatay hızını kıyıdaki gözlemci nasıl ölçer? Hava direncini yok say.",
+      "options": [
+        "Sıfır",
+        "Geminin hızı kadar",
+        "Sürekli artar"
+      ],
+      "answer": 1,
+      "why": "Yatay kuvvet olmadığından top bırakıldığı andaki yatay hızını korur."
+    },
+    {
+      "id": "alistirma-05",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "ref": "Alıştırma · CSE 181 slaytları",
+      "lang": "tr",
+      "stem": "Bir yıldız tayfında birden çok karanlık çizgi laboratuvardaki bir elementin çizgileriyle örtüşüyor. Bu neyi destekler?",
+      "options": [
+        "Yıldızın yaşını kesin olarak verir",
+        "Yıldızın uzaklığını tek başına belirler",
+        "Işık yolunda o elementin bulunduğunu"
+      ],
+      "answer": 2,
+      "why": "Belirli dalga boylarındaki soğurma çizgileri elementin ayırt edici izidir."
+    },
+    {
+      "id": "alistirma-06",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "deney-ve-isik"
+      ],
+      "ref": "Alıştırma · CSE 181 slaytları",
+      "lang": "tr",
+      "stem": "Bir teleskobun ana ışık toplayıcısı içbükey aynaysa hangi sınıfa girer?",
+      "options": [
+        "Reflecting",
+        "Refracting",
+        "Bileşik mikroskop"
+      ],
+      "answer": 0,
+      "why": "Yansıtmalı teleskop ışığı ana aynada toplar."
+    },
+    {
+      "id": "alistirma-07",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "newton"
+      ],
+      "ref": "Alıştırma · CSE 181 slaytları",
+      "lang": "tr",
+      "stem": "Aynı iki cismin merkezleri arasındaki uzaklık üç katına çıkarsa çekim kuvveti nasıl değişir?",
+      "options": [
+        "Üçte birine iner",
+        "Dokuzda birine iner",
+        "Üç katına çıkar"
+      ],
+      "answer": 1,
+      "why": "Kuvvet uzaklığın karesiyle ters orantılıdır."
+    },
+    {
+      "id": "alistirma-08",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "newton"
+      ],
+      "ref": "Alıştırma · CSE 181 slaytları",
+      "lang": "tr",
+      "stem": "Sabit süratle çembersel yörüngede dönen uydunun ivmesi hangi yöndedir?",
+      "options": [
+        "Teğet",
+        "Dışarı",
+        "Merkeze"
+      ],
+      "answer": 2,
+      "why": "Hız vektörünün yönünü değiştiren net kuvvet merkeze doğrudur."
+    },
+    {
+      "id": "alistirma-09",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "gazlar-ve-baglar"
+      ],
+      "ref": "Alıştırma · CSE 181 slaytları",
+      "lang": "tr",
+      "stem": "Sıcaklığı ve miktarı sabit ideal gaz 6 litreden 2 litreye sıkıştırılıyor. Başlangıç basıncı 2 atm ise son basınç kaç atm olur?",
+      "options": [
+        "6",
+        "4",
+        "12"
+      ],
+      "answer": 0,
+      "why": "Basınç ile hacmin çarpımı 12 atm·L kalır."
+    },
+    {
+      "id": "alistirma-10",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "gazlar-ve-baglar"
+      ],
+      "ref": "Alıştırma · CSE 181 slaytları",
+      "lang": "tr",
+      "stem": "Bir atom iki elektron verirse net yükü kaç temel yük olur?",
+      "options": [
+        "−2",
+        "0",
+        "+2"
+      ],
+      "answer": 2,
+      "why": "Nötr atom iki negatif yük kaybeder."
+    },
+    {
+      "id": "alistirma-11",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "organik-kimya"
+      ],
+      "ref": "Alıştırma · CSE 181 slaytları",
+      "lang": "tr",
+      "stem": "Bağ sırası aynı olan iki molekülün uzaydaki dizilişleri farklı. Hangi alan bu farkı inceler?",
+      "options": [
+        "Stokiyometri",
+        "Stereokimya",
+        "Termometri"
+      ],
+      "answer": 1,
+      "why": "Stereokimya atomların üç boyutlu yerleşimini inceler."
+    },
+    {
+      "id": "alistirma-12",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "organik-kimya"
+      ],
+      "ref": "Alıştırma · CSE 181 slaytları",
+      "lang": "tr",
+      "stem": "Etanol ile dimetil eterin molekül formülü aynıyken neden ayrı bileşiklerdir?",
+      "options": [
+        "Atomların bağlanma sırası farklıdır",
+        "Karbon sayısı farklıdır",
+        "Oksijen sayısı farklıdır"
+      ],
+      "answer": 0,
+      "why": "Birinde oksijen hidrojene ve karbona, diğerinde iki karbona bağlıdır."
+    },
+    {
+      "id": "alistirma-13",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "kalitim"
+      ],
+      "ref": "Alıştırma · CSE 181 slaytları",
+      "lang": "tr",
+      "stem": "Aa ile aa çaprazlanırsa yavrunun aa olma olasılığı nedir?",
+      "options": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "answer": 1,
+      "why": "İkinci ebeveyn daima a verir. İlkinden a gelme olasılığı yarıdır."
+    },
+    {
+      "id": "alistirma-14",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "kalitim"
+      ],
+      "ref": "Alıştırma · CSE 181 slaytları",
+      "lang": "tr",
+      "stem": "Kalıtsal bir özelliğin doğal seçilimle yayılmasını en doğrudan hangi veri destekler?",
+      "options": [
+        "Özelliğin kolay gözlenmesi",
+        "Bireyin yaşamı boyunca büyümesi",
+        "Taşıyıcıların ortalama daha çok üreyebilen yavru bırakması"
+      ],
+      "answer": 2,
+      "why": "Kalıtsal farklılık üreme başarısıyla ilişkiliyse nesiller boyunca sıklığı değişebilir."
+    },
+    {
+      "id": "alistirma-15",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "hesaplama"
+      ],
+      "ref": "Alıştırma · CSE 181 slaytları",
+      "lang": "tr",
+      "stem": "Beş ayrı durumu sabit uzunlukta kodlamak için en az kaç bit gerekir?",
+      "options": [
+        "3",
+        "2",
+        "5"
+      ],
+      "answer": 0,
+      "why": "İki bit dört, üç bit sekiz farklı kod verir."
+    }
+  ]
+}

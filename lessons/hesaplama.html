@@ -1,0 +1,69 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final çalışması</span>
+  <h1>Bitlerden Turing makinesine</h1>
+  <p class="lead">Dört yönü iki anahtarla kodla, sonra bir makinenin tek tek sembolleri nasıl dönüştürdüğünü izle.</p>
+  <p><a href="../resources/slides/lec-13.pdf">13. slayt seti · Hesaplama</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="bit" data-min="3">
+    <h2>İki anahtarla dört yön</h2>
+    <p>Bir anahtar açık ya da kapalı olabilir. İkinci anahtarı ekle ve ilkini sabit tutarken diğerini değiştir. Kaç farklı çift yazabildin?</p>
+    <div class="box box--intuition"><span class="box__label">Sezgi</span>00 kuzey, 01 doğu, 10 güney ve 11 batı olsun. $n$ bağımsız ikili anahtar $2^n$ durum verir. Kodun anlamı için göndericiyle alıcı aynı tabloyu kullanmalıdır.</div>
+    <div data-exam-ref="final-sorular-q4"></div>
+  </section>
+  <section class="lsec" id="mantik" data-min="3">
+    <h2>Bir biti sorgula</h2>
+    <p>Bu tabloda doğu ile batının ortak özelliğini bul. İki kodun da son biti 1. İlk bitin değerini nasıl göz ardı edersin?</p>
+    <div class="box box--rule"><span class="box__label">Kural</span>Bit düzeyinde VE (AND) işlemi yalnız iki girdi de 1 ise 1 verir. $11$ ile $01$ üzerinde VE işlemi $01$ üretir. Maske ilk biti sıfırlar.</div>
+    <div class="quiz" id="hesaplama-1">
+      <p class="quiz__q">Her a yerine b, her b yerine a yazan makine aab girdisinde ne üretir?</p>
+      <button class="quiz__opt">baa<span class="why">Bu yalnızca dizinin tersidir.</span></button>
+      <button class="quiz__opt" data-correct>bba<span class="why">Sıra korunur ve üç sembol de değişir.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="bant" data-min="3">
+    <h2>Bant üzerinde sembol değiştir</h2>
+    <p>Slayttaki sembol değiştiriciye (symbol exchanger) aba ver. Başlangıç durumunda soldaki boşluğu geç. Sonra her a yerine b, her b yerine a yaz ve sağa ilerle.</p>
+    <div class="box box--example"><span class="box__label">Örnek</span>Geçiş kuralı durum ile okunan simgeyi alır, yeni durumu, yazılacak simgeyi ve hareketi belirler. Sağdaki boşlukta durmadan önce bandın bab olmasını beklersin.</div>
+    <div id="bant-adim"></div>
+  </section>
+  <section class="lsec" id="bellek" data-min="3">
+    <h2>Program nerede durur?</h2>
+    <p>Sembol değiştirme kuralını başka bir kuralla değiştirmek istediğini düşün. Von Neumann mimarisinde komutları da veriler gibi belleğe yerleştirebilirsin.</p>
+    <div class="box box--trap"><span class="box__label">Dikkat</span>Saklı program (stored program) ilkesinde işlemci komutu getirir, çözer ve yürütür. Turing makinesinin bant üzerindeki tek adımı bir fiziksel işlemci komutuyla birebir eşleşmek zorunda değildir.</div>
+    <div class="quiz" id="hesaplama-2">
+      <p class="quiz__q">İki bağımsız bit ile dört yön kodlandı. Aynı uzunlukta beşinci bir duruma yer var mı?</p>
+      <button class="quiz__opt" data-correct>Var<span class="why">00 da bir yön için kullanıldı.</span></button>
+      <button class="quiz__opt">Yok<span class="why">Dört olası çiftin tamamı dolu.</span></button>
+    </div>
+  </section>
+</article>
+<script>
+(() => {
+  const tape = [..."□aba□"];
+  let head = 0;
+  const frames = [];
+  function record(caption) {
+    frames.push({ tape: [...tape], head, caption });
+  }
+  record("q₀ · Soldaki boşluğu oku.");
+  head++;
+  record("q₁ · Sağdaki ilk simgeye geç.");
+  while (tape[head] !== "□") {
+    const read = tape[head];
+    const write = read === "a" ? "b" : "a";
+    tape[head++] = write;
+    record(`q₁ · ${read} okundu, ${write} yazıldı. Okuma kafası sağa kaydı.`);
+  }
+  record("Dur · Sağ boşluğa ulaştın.");
+  Lab.stepper(document.getElementById("bant-adim"), {
+    title: "Sembol değiştirici · Çerçeve okuma kafasını gösterir",
+    frames,
+    render({ tape, head }, i, stage) {
+      stage.innerHTML = tape.map((symbol, position) =>
+        `<code style="display:inline-block;padding:var(--sp-3);border:2px solid var(${position === head ? "--accent" : "--border"})">${symbol}</code>`
+      ).join("");
+    }
+  });
+})();
+</script>

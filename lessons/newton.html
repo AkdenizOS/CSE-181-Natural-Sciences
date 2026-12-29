@@ -1,0 +1,39 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize çalışması</span>
+  <h1>Newton ve yörüngede serbest düşüş</h1>
+  <p class="lead">Uydu sürekli Dünya’ya doğru ivmeleniyorsa neden yere çarpmıyor?</p>
+  <p><a href="../resources/slides/lec-06.pdf">6. slayt seti · Newton</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="hiz" data-min="3">
+    <h2>Kilometre sayacından anlık hıza</h2>
+    <p>Bir araç 10 saniyede 100 m gidiyor. Gösterge beşinci saniyede mutlaka 10 m/s mi gösterir?</p>
+    <div class="box box--intuition"><span class="box__label">Sezgi</span>Yer değiştirmeyi süreye bölmek ortalama hızı verir. Tek yönde giden araç için konum grafiğindeki iki noktayı yaklaştırınca kesenin eğimi teğetin eğimine, yani anlık hıza (instantaneous velocity) yaklaşır.</div>
+  </section>
+  <section class="lsec" id="kuvvet" data-min="3">
+    <h2>Hızın yönünü değiştir</h2>
+    <p>Bir diski buz üstünde kaydır. Sürtünme yoksa yönünü değiştirmek için yandan itmen gerekir. Bu, eylemsizliğin (inertia) sonucudur.</p>
+    <div class="box box--rule"><span class="box__label">Kural</span>Sabit kütlede $F_{net}=ma$. İtme sırasında diskin eline uyguladığı karşı kuvvet eline etkir. İki kuvveti diskin kuvvet toplamında birbirinden çıkarma.</div>
+    <div class="quiz" id="newton-1">
+      <p class="quiz__q">Aynı dairesel yörüngede uydunun kütlesi iki katına çıkarsa gereken sürat ne olur?</p>
+      <button class="quiz__opt">Değişmez<span class="why">Yörünge denkleminde uydu kütlesi sadeleşir.</span></button>
+      <button class="quiz__opt" data-correct>İki katına çıkar<span class="why">Çekim kuvvetiyle birlikte eylemsizlik de artar.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="yorunge" data-min="3">
+    <h2>Düşerken yüzeyi ıskala</h2>
+    <p>Bir cismi yatay fırlattığında hızını artırdıkça daha uzağa düşer. Atmosferin üstünde uygun hızda Dünya yüzeyi de cismin altından aynı ölçüde eğrilir.</p>
+    <div class="box box--example"><span class="box__label">Örnek</span>Dairesel yörüngede çekim merkezcil kuvveti sağlar. $GMm/r^2=mv^2/r$ eşitliğinden $v=\sqrt{GM/r}$ çıkar. Aynı yarıçapta uydu kütlesi sadeleşir.</div>
+    <div data-exam-ref="vize-1-havuz-q50"></div>
+  </section>
+  <section class="lsec" id="yaricap" data-min="3">
+    <h2>Uzaklığın başlangıç noktasını seç</h2>
+    <p>Dünya yarıçapı $R$, yüzeyden yükseklik $h$ olsun. Yüksekliği bir Dünya yarıçapına çıkardığında çekim ivmesini tahmin et.</p>
+    <div class="box box--trap"><span class="box__label">Dikkat</span>Uzaklık merkezden ölçülür. $r=R+h=2R$ olunca $GM/r^2$ yüzey değerinin dörtte birine iner. Ağırlıksızlık hissi uydu ve yolcunun birlikte düşmesinden gelir.</div>
+    <div class="quiz" id="newton-2">
+      <p class="quiz__q">Konum-zaman grafiğinde tek bir noktadaki teğetin eğimi nedir?</p>
+      <button class="quiz__opt" data-correct>Anlık hız<span class="why">Konumun zamana göre türevidir.</span></button>
+      <button class="quiz__opt">İvme<span class="why">İvme hız-zaman grafiğinin eğimidir.</span></button>
+    </div>
+  </section>
+</article>

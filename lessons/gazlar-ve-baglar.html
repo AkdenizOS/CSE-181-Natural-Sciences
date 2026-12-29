@@ -1,0 +1,57 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final çalışması</span>
+  <h1>Gaz basıncından kimyasal bağa</h1>
+  <p class="lead">Bir dağın tepesindeki cıva sütunu ile kapalı bir şırıngadaki havayı aynı basınç kavramıyla açıkla.</p>
+  <p><a href="../resources/slides/lec-08.pdf">8. slayt seti · Klasik kimya</a> · <a href="../resources/slides/lec-09.pdf">9. slayt seti · Modern kimya ve bağlar</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="sutun" data-min="3">
+    <h2>Cıvayı tüpte ne tutuyor?</h2>
+    <p>Torricelli’nin ters çevrilmiş tüpünü düşün. Tüpün üst kısmı neredeyse boşken haznedeki sıvıya atmosfer bastırır. Dağa çıkınca sütun neden kısalır?</p>
+    <div class="box box--intuition"><span class="box__label">Sezgi</span>Dengedeki basınç (pressure) yaklaşık $P=ρgh$ olur. Aynı sıvı ve yaklaşık aynı yerçekimi için dış basınç düşünce yükseklik de düşer.</div>
+  </section>
+  <section class="lsec" id="boyle" data-min="3">
+    <h2>Hacmi yarıya indir</h2>
+    <p>Kapalı bir pistonda 1 atm basınçta 12 L gaz var. Sıcaklığı sabit tutarak hacmi 6 L yap. Sonraki adımı açmadan basıncı tahmin et.</p>
+    <div class="box box--rule"><span class="box__label">Kural</span>Boyle yasasında sabit miktardaki ideal gaz için $P_1V_1=P_2V_2$. Çarpım 12 atm·L kaldığından 6 L’de 2 atm, 3 L’de 4 atm okursun.</div>
+    <div id="boyle-adim"></div>
+    <div class="quiz" id="gazlar-ve-baglar-1">
+      <p class="quiz__q">İdeal gazın sıcaklığı artarken hacmi sabit tutuluyor. Boyle yasasıyla basınç sabit denebilir mi?</p>
+      <button class="quiz__opt" data-correct>Hayır<span class="why">Sabit sıcaklık koşulu sağlanmıyor.</span></button>
+      <button class="quiz__opt">Evet<span class="why">Yalnızca hacmi sabitlemek yeterli olmaz.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="oran" data-min="3">
+    <h2>Gazlardan atom oranlarına</h2>
+    <p>Dalton’un katlı oranlarını (multiple proportions) iki karbon oksitte ara. Aynı 12 g karbon birinde 16 g, diğerinde 32 g oksijenle birleşiyor.</p>
+    <div class="box box--example"><span class="box__label">Örnek</span>Karbonu sabit tutunca oksijen kütlelerinin oranı $16:32=1:2$. CO ve CO₂ formülleri de her karbon başına bir ve iki oksijen atomu gösterir.</div>
+  </section>
+  <section class="lsec" id="bag" data-min="3">
+    <h2>Tablodan bağa geç</h2>
+    <p>Mendeleyev benzer özelliklerin tekrarından yararlanarak tablosunda boşluklar bıraktı. Bugünkü tabloda aynı gruptaki birçok element benzer dış elektron düzeni taşır.</p>
+    <div class="box box--trap"><span class="box__label">Dikkat</span>NaCl’de zıt yüklü iyonlar birbirini çeker. H₂’de iki atom elektron çifti paylaşır. İyonik bağ (ionic bond) ile kovalent bağı (covalent bond) ayırırken yalnız atom sayısına bakma.</div>
+    <div class="quiz" id="gazlar-ve-baglar-2">
+      <p class="quiz__q">H₂ molekülündeki iki atomu bir arada tutan bağ hangisi?</p>
+      <button class="quiz__opt">Kovalent<span class="why">İki hidrojen bir elektron çifti paylaşır.</span></button>
+      <button class="quiz__opt" data-correct>İyonik<span class="why">İki zıt yüklü iyon yoktur.</span></button>
+    </div>
+    <div data-exam-ref="2024-final-q6"></div>
+  </section>
+</article>
+<script>
+(() => {
+  const frames = [12, 6, 4, 3, 2].map(volume => ({
+    volume,
+    caption: `${volume} L × ${12 / volume} atm = 12 atm·L`
+  }));
+  Lab.stepper(document.getElementById("boyle-adim"), {
+    title: "Pistonu sıkıştır · Sabit sıcaklık",
+    frames,
+    render({ volume }, i, stage) {
+      stage.innerHTML = `<div style="border:1px solid var(--border)">
+        <div style="width:${100 * volume / 12}%;background:var(--accent);height:2rem"></div>
+      </div><p>Gaz hacmi ${volume} L · Basınç ${12 / volume} atm</p>`;
+    }
+  });
+})();
+</script>

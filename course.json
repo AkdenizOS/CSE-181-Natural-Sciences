@@ -1,0 +1,211 @@
+{
+  "version": 2,
+  "code": "CSE 181",
+  "slug": "cse-181",
+  "repo": "CSE-181-Natural-Sciences",
+  "title": "Natural Sciences",
+  "program": "cse",
+  "year": 1,
+  "lead": "Bir gölgeyle Dünya’yı ölç, bir prizmayla ışığı çözümle ve bir makinenin sembolleri nasıl işlediğini izle.",
+  "start": {
+    "title": "İlk dersten başla",
+    "page": "?konu=antik-bilim"
+  },
+  "questions": "exams/questions.json",
+  "parts": [
+    {
+      "title": "Bilim tarihi ve fizik",
+      "exam": "vize",
+      "items": [
+        {
+          "kind": "lesson",
+          "slug": "antik-bilim",
+          "title": "Gölgeden Dünya’nın çevresine",
+          "file": "lessons/antik-bilim.html",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "gok-modelleri",
+          "title": "Hareketli bir Dünya’dan gökyüzüne bakmak",
+          "file": "lessons/gok-modelleri.html",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "deney-ve-isik",
+          "title": "Deney, ışık ve bilginin paylaşımı",
+          "file": "lessons/deney-ve-isik.html",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "newton",
+          "title": "Newton ve yörüngede serbest düşüş",
+          "file": "lessons/newton.html",
+          "min": 12
+        }
+      ]
+    },
+    {
+      "title": "Kimya, biyoloji ve hesaplama",
+      "exam": "final",
+      "items": [
+        {
+          "kind": "lesson",
+          "slug": "gazlar-ve-baglar",
+          "title": "Gaz basıncından kimyasal bağa",
+          "file": "lessons/gazlar-ve-baglar.html",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "organik-kimya",
+          "title": "Aynı formül, farklı moleküller",
+          "file": "lessons/organik-kimya.html",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "kalitim",
+          "title": "Hücre, doğal seçilim ve kalıtım",
+          "file": "lessons/kalitim.html",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "hesaplama",
+          "title": "Bitlerden Turing makinesine",
+          "file": "lessons/hesaplama.html",
+          "min": 12
+        }
+      ]
+    },
+    {
+      "title": "Çalışma kaynakları",
+      "items": [
+        {
+          "kind": "questions",
+          "title": "Soru bankası ve sınav arşivi"
+        },
+        {
+          "kind": "note",
+          "title": "Ders bilgileri",
+          "file": "course-info.md"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "group": "Ders",
+      "title": "Ders bilgi formu",
+      "file": "resources/course-info.pdf"
+    },
+    {
+      "group": "Kitap",
+      "title": "Thomas L. Isenhour · The Evolution of Modern Science",
+      "file": "resources/books/the-evolution-of-modern-science.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "1 · Bilim ve nedenler",
+      "file": "resources/slides/lec-01.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "2 · Antik Yunan",
+      "file": "resources/slides/lec-02.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "3 · Roma ve İslam dünyası",
+      "file": "resources/slides/lec-03.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "4 · Galileo",
+      "file": "resources/slides/lec-04.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "5 · Deneysel bilim",
+      "file": "resources/slides/lec-05.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "6 · Newton",
+      "file": "resources/slides/lec-06.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "7 · Aydınlanma",
+      "file": "resources/slides/lec-07.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "8 · Klasik kimya",
+      "file": "resources/slides/lec-08.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "9 · Modern kimya ve bağlar",
+      "file": "resources/slides/lec-09.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "10 · Organik kimya",
+      "file": "resources/slides/lec-10.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "11 · Biyoloji",
+      "file": "resources/slides/lec-11.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "12 · Genetik",
+      "file": "resources/slides/lec-12.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "13 · Hesaplama",
+      "file": "resources/slides/lec-13.pdf"
+    },
+    {
+      "group": "Ek kaynaklar",
+      "title": "Arşimet ve kürenin hacmi",
+      "file": "resources/slides/archimedes-sphere-volume.pdf"
+    },
+    {
+      "group": "Ek kaynaklar",
+      "title": "İlk quiz notları",
+      "file": "resources/notes/quiz-1.docx"
+    },
+    {
+      "group": "Ek kaynaklar",
+      "title": "Olası sorular",
+      "file": "resources/notes/olasi-sorular.docx"
+    },
+    {
+      "group": "Ek kaynaklar",
+      "title": "Ders 4–7 notları",
+      "file": "resources/notes/vize-2-notlar.pdf"
+    },
+    {
+      "group": "Ek kaynaklar",
+      "title": "Vize çözüm notları",
+      "file": "resources/notes/vize-2-cozumleri.pdf"
+    },
+    {
+      "group": "Ek kaynaklar",
+      "title": "Ders 8–12 örnekleri",
+      "file": "resources/notes/ornekler-8-12.pdf"
+    },
+    {
+      "group": "Ek kaynaklar",
+      "title": "Final çözüm notları",
+      "file": "resources/notes/final-cozumleri.pdf"
+    }
+  ]
+}
